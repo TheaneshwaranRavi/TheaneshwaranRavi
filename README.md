@@ -14,3 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## Projects
+
+### Aeriform Drone | B.E. Mechatronics Team Project (2021)
+Co-authored a design and fabrication report at Hindusthan College of Engineering and Technology with a four-person team. We reviewed drone safety challenges and documented the mechanical design and prototyping of a counter-drone concept.
